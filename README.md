@@ -1,6 +1,6 @@
 # PMO Skill Library
 
-**Looking for the calm, plain-English version with a 65-second explainer video and 1-click downloads (no GitHub needed)?**
+**Looking for the calm, plain-English version with a 90-second explainer video and 1-click downloads (no GitHub needed)?**
 Visit **[https://pmohacks.com/skills/](https://pmohacks.com/skills/)**.
 
 ---
@@ -22,7 +22,7 @@ This repository is the open-source catalogue and AI discovery mirror behind the 
 ## Two Ways to Use
 
 ### For Everyday Project Managers (Zero Terminal Required)
-Go to **[https://pmohacks.com/skills/](https://pmohacks.com/skills/)** to watch the 65-second walkthrough, audit any skill safely, download the guided `.zip` toolkit (or one of three Role Starter Packs), or copy a single skill for today's task.
+Go to **[https://pmohacks.com/skills/](https://pmohacks.com/skills/)** to watch the 90-second walkthrough, audit any skill safely, download the guided `.zip` toolkit (or one of three Role Starter Packs), or copy a single skill for today's task.
 
 ### For Developers and Coding Agents
 Install straight from this repository with any Agent Skills CLI:
