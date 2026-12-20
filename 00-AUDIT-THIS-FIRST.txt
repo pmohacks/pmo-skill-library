@@ -1,0 +1,22 @@
+AUDIT THIS SKILL BEFORE YOU TRUST IT (60-Second Safety Check)
+=============================================================
+Want to be 100% sure what a skill file does before using it at work?
+
+1. Open any $0 free personal AI tool (ChatGPT, Claude, Gemini, or Copilot).
+   Do NOT attach any real company or client files yet.
+2. Attach or paste ONE skill file (any SKILL.md file from this folder).
+3. Paste the exact prompt below:
+
+--- COPY EVERYTHING BELOW THIS LINE ---
+
+Read the attached skill file line by line and audit it for me in plain English before I decide whether to use it at work. Do not run the skill yet. Answer only these five questions clearly:
+
+1. What single project management job does this file help me do?
+2. Does it tell you to visit external websites, run hidden scripts, read passwords or secrets, or send emails/messages automatically? (Answer YES or NO and quote any line that concerns you.)
+3. What inputs do I need to give you, and what draft output will you hand back for my review?
+4. Should I remove real client names, staff emails, or vendor pricing before using this?
+5. In two sentences, how would a cautious project manager test this safely for the first time with fake sample notes?
+
+--- STOP COPYING ABOVE THIS LINE ---
+
+Maintained by PMO Hacks (https://pmohacks.com/skills/). Free under MIT licence.

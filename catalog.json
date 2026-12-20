@@ -1,0 +1,901 @@
+{
+  "name": "PMO Skill Library",
+  "website": "https://pmohacks.com/skills/",
+  "repository": "https://github.com/pmohacks/pmo-skill-library",
+  "standard": "agentskills.io",
+  "vetting": "pmo-hacks-5-gate",
+  "updated": "2026-12-20",
+  "total_skills": 23,
+  "core_playbooks": 22,
+  "packs": [
+    {
+      "id": "complete",
+      "title": "Complete PMO Skill Library (Guided Pack)",
+      "summary": "All 22 daily PM skills plus the built-in Skill Finder, plain-English setup guide, and 60-second safety audit prompt.",
+      "zip_filename": "pmo-skill-library-complete.zip",
+      "skills": [
+        "backlog-slicer",
+        "cutover-runbook",
+        "exec-escalation-brief",
+        "friday-brief",
+        "intake-and-baseline",
+        "meeting-notes-to-actions",
+        "options-first-coach",
+        "patient-ai-guide",
+        "pm-career-translator",
+        "pm-deep-research",
+        "post-mortem-facilitator",
+        "premortem-risk-builder",
+        "privacy-scrubber",
+        "project-charter",
+        "raci-auditor",
+        "requirements-hunter",
+        "scope-creep-tradeoff",
+        "sme-validation-pack",
+        "sow-contract-triage",
+        "sprint-retro-pack",
+        "tool-bridge-export",
+        "weekly-delivery-control"
+      ]
+    },
+    {
+      "id": "solo-pm",
+      "title": "Solo PM Starter Pack",
+      "summary": "6 everyday essentials (Charter, Privacy Scrubber, Patient Guide, Intake Baseline, Meeting Notes to Actions, Friday Brief) plus Skill Finder.",
+      "zip_filename": "pmo-pack-solo-pm.zip",
+      "skills": [
+        "friday-brief",
+        "intake-and-baseline",
+        "meeting-notes-to-actions",
+        "patient-ai-guide",
+        "privacy-scrubber",
+        "project-charter"
+      ]
+    },
+    {
+      "id": "agile-scrum",
+      "title": "Agile & Scrum Pack",
+      "summary": "6 sprint and release essentials (Charter, Privacy Scrubber, Backlog Slicer, Requirements Hunter, Sprint Retro, Cutover Runbook) plus Skill Finder.",
+      "zip_filename": "pmo-pack-agile-scrum.zip",
+      "skills": [
+        "backlog-slicer",
+        "cutover-runbook",
+        "privacy-scrubber",
+        "project-charter",
+        "requirements-hunter",
+        "sprint-retro-pack"
+      ]
+    },
+    {
+      "id": "pmo-director",
+      "title": "PMO Director & Governance Pack",
+      "summary": "7 leadership essentials (Charter, Privacy Scrubber, Scope Trade-Off, Pre-Mortem Risk, RACI Auditor, Exec Escalation, SOW Triage) plus Skill Finder.",
+      "zip_filename": "pmo-pack-pmo-director.zip",
+      "skills": [
+        "exec-escalation-brief",
+        "premortem-risk-builder",
+        "privacy-scrubber",
+        "project-charter",
+        "raci-auditor",
+        "scope-creep-tradeoff",
+        "sow-contract-triage"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "slug": "00-skill-finder",
+      "name": "00-skill-finder",
+      "title": "Skill Finder: Pick the Right PM Skill Safely",
+      "description": "Calm built-in guide for the PMO Skill Library: asks what is on your desk today, recommends one matching PM skill in plain English, explains what it does and never touches, and waits for your approval before starting.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/find-skill",
+      "category": "setup",
+      "headache": "Before You Start",
+      "lifecycle": "cross-phase",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [
+        "solo-pm",
+        "agile-scrum",
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/",
+      "skill_path": "skills/00-skill-finder/SKILL.md",
+      "download_zip": "/downloads/skills/00-skill-finder.zip",
+      "lines": 56
+    },
+    {
+      "slug": "backlog-slicer",
+      "name": "backlog-slicer",
+      "title": "Backlog Slicer & Acceptance Criteria",
+      "description": "Splits oversized Product Backlog items into independent vertical Sprint slices with clear user value and testable Given / When / Then acceptance criteria.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/slice-story",
+      "category": "agile",
+      "headache": "Agile & Launches",
+      "lifecycle": "plan",
+      "roles": [
+        "scrum-master",
+        "pm"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "agile-scrum"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-backlog-slicer",
+      "skill_path": "skills/backlog-slicer/SKILL.md",
+      "download_zip": "/downloads/skills/backlog-slicer.zip",
+      "lines": 57
+    },
+    {
+      "slug": "cutover-runbook",
+      "name": "cutover-runbook",
+      "title": "Go-Live Cutover & Rollback Runbook",
+      "description": "Generates time-sequenced launch weekend cutover runbooks with Go / No-Go entry criteria, named step owners, smoke tests, and explicit rollback abort thresholds.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/cutover-plan",
+      "category": "agile",
+      "headache": "Agile & Launches",
+      "lifecycle": "close",
+      "roles": [
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "agile-scrum"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-cutover-runbook",
+      "skill_path": "skills/cutover-runbook/SKILL.md",
+      "download_zip": "/downloads/skills/cutover-runbook.zip",
+      "lines": 52
+    },
+    {
+      "slug": "exec-escalation-brief",
+      "name": "exec-escalation-brief",
+      "title": "Executive Escalation & Blocker Brief",
+      "description": "Transforms urgent project blockers and delays into crisp, blame-free 45-second executive escalation briefs requesting one clear leadership action.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/escalate-blocker",
+      "category": "comms",
+      "headache": "Boss Updates & Career",
+      "lifecycle": "execute",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-exec-escalation-brief",
+      "skill_path": "skills/exec-escalation-brief/SKILL.md",
+      "download_zip": "/downloads/skills/exec-escalation-brief.zip",
+      "lines": 63
+    },
+    {
+      "slug": "friday-brief",
+      "name": "friday-brief",
+      "title": "Friday Executive Brief",
+      "description": "Turns messy weekly project notes, emails, or task lists into a calm, executive-ready Friday update under 140 words in plain everyday English without invented dates or percentages.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/friday-brief",
+      "category": "comms",
+      "headache": "Boss Updates & Career",
+      "lifecycle": "execute",
+      "roles": [
+        "coordinator",
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [
+        "solo-pm"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-friday-brief",
+      "skill_path": "skills/friday-brief/SKILL.md",
+      "download_zip": "/downloads/skills/friday-brief.zip",
+      "lines": 61
+    },
+    {
+      "slug": "intake-and-baseline",
+      "name": "intake-and-baseline",
+      "title": "Intake & Project Baseline Builder",
+      "description": "Classifies new projects into Tier 1 Fast Track, Tier 2 Core Delivery, or Tier 3 Complex, asks only missing numbered intake questions, and builds 00_Project_Record.md plus a tier-matched Draft Baseline v0.9.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/intake-baseline",
+      "category": "scope",
+      "headache": "Scope & Risk Surprises",
+      "lifecycle": "initiate",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "solo-pm"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-intake-and-baseline",
+      "skill_path": "skills/intake-and-baseline/SKILL.md",
+      "download_zip": "/downloads/skills/intake-and-baseline.zip",
+      "lines": 57
+    },
+    {
+      "slug": "meeting-notes-to-actions",
+      "name": "meeting-notes-to-actions",
+      "title": "Meeting Notes to Actions & RAID",
+      "description": "Turns messy meeting notes or call transcripts into settled Decisions, Actions with owner/due/quote evidence, Vague Intentions caught before dropping, Conflicts, formula-safe RAID updates, and a follow-up under 150 words.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/meeting-notes",
+      "category": "meetings",
+      "headache": "After a Messy Meeting",
+      "lifecycle": "execute",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [
+        "solo-pm"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-meeting-notes-to-actions",
+      "skill_path": "skills/meeting-notes-to-actions/SKILL.md",
+      "download_zip": "/downloads/skills/meeting-notes-to-actions.zip",
+      "lines": 56
+    },
+    {
+      "slug": "options-first-coach",
+      "name": "options-first-coach",
+      "title": "Options-First, No-Wall-of-Text AI Coach",
+      "description": "Enforces concise, options-first AI replies with crisp numbered choices ((Recommended) first) instead of long written essays or open-ended questions, so users steer by replying 1, 2, or 3.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/options-mode",
+      "category": "setup",
+      "headache": "Before You Start",
+      "lifecycle": "cross-phase",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-options-first-coach",
+      "skill_path": "skills/options-first-coach/SKILL.md",
+      "download_zip": "/downloads/skills/options-first-coach.zip",
+      "lines": 47
+    },
+    {
+      "slug": "patient-ai-guide",
+      "name": "patient-ai-guide",
+      "title": "Patient AI Onboarding Guide (Guide 0)",
+      "description": "Calm, plain-English AI onboarding guide for experienced project managers who feel behind or nervous about making mistakes. Enforces one question per turn, privacy safety check first, and one 5-minute real win.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/start-guide",
+      "category": "setup",
+      "headache": "Before You Start",
+      "lifecycle": "cross-phase",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [
+        "solo-pm"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-patient-ai-guide",
+      "skill_path": "skills/patient-ai-guide/SKILL.md",
+      "download_zip": "/downloads/skills/patient-ai-guide.zip",
+      "lines": 53
+    },
+    {
+      "slug": "pm-career-translator",
+      "name": "pm-career-translator",
+      "title": "PM Career & Resume Translator",
+      "description": "Translates non-PM experience (operations, teaching, healthcare, hospitality, admin) into factual, recruiter-ready PM resume bullets tailored to target job descriptions with zero invented facts or metrics.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/translate-resume",
+      "category": "comms",
+      "headache": "Boss Updates & Career",
+      "lifecycle": "cross-phase",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-pm-career-translator",
+      "skill_path": "skills/pm-career-translator/SKILL.md",
+      "download_zip": "/downloads/skills/pm-career-translator.zip",
+      "lines": 55
+    },
+    {
+      "slug": "pm-deep-research",
+      "name": "pm-deep-research",
+      "title": "Deep Research PM Market & Vendor Brief",
+      "description": "Structures multi-source PM research briefs for vendor selection, regulatory changes, compliance rules, and buy-vs-build business cases with explicit source verification and date stamps.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/pm-research",
+      "category": "research",
+      "headache": "Vendors & Exports",
+      "lifecycle": "initiate",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-pm-deep-research",
+      "skill_path": "skills/pm-deep-research/SKILL.md",
+      "download_zip": "/downloads/skills/pm-deep-research.zip",
+      "lines": 53
+    },
+    {
+      "slug": "post-mortem-facilitator",
+      "name": "post-mortem-facilitator",
+      "title": "Blameless Post-Mortem Facilitator",
+      "description": "Builds blameless post-mortem reviews and project lessons-learned packs focused on missing systemic checks, factual timelines, and owned process changes.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/post-mortem",
+      "category": "meetings",
+      "headache": "After a Messy Meeting",
+      "lifecycle": "close",
+      "roles": [
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-post-mortem-facilitator",
+      "skill_path": "skills/post-mortem-facilitator/SKILL.md",
+      "download_zip": "/downloads/skills/post-mortem-facilitator.zip",
+      "lines": 51
+    },
+    {
+      "slug": "premortem-risk-builder",
+      "name": "premortem-risk-builder",
+      "title": "Pre-Mortem & Risk Register Builder",
+      "description": "Facilitates a structured pre-mortem failure exercise and converts top workplace failure modes into Cause-Event-Impact Risk Register rows with measurable early triggers and real mitigations.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/premortem",
+      "category": "scope",
+      "headache": "Scope & Risk Surprises",
+      "lifecycle": "plan",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-premortem-risk-builder",
+      "skill_path": "skills/premortem-risk-builder/SKILL.md",
+      "download_zip": "/downloads/skills/premortem-risk-builder.zip",
+      "lines": 59
+    },
+    {
+      "slug": "privacy-scrubber",
+      "name": "privacy-scrubber",
+      "title": "AI Workspace Privacy Scrubber",
+      "description": "Replaces client names, personal identities, emails, phone numbers, URLs, and confidential dollar figures with consistent reversible placeholders before drafting project briefs or RAID updates.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/scrub-notes",
+      "category": "setup",
+      "headache": "Before You Start",
+      "lifecycle": "cross-phase",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [
+        "solo-pm",
+        "agile-scrum",
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-privacy-scrubber",
+      "skill_path": "skills/privacy-scrubber/SKILL.md",
+      "download_zip": "/downloads/skills/privacy-scrubber.zip",
+      "lines": 55
+    },
+    {
+      "slug": "project-charter",
+      "name": "project-charter",
+      "title": "Project Charter: Standing AI Project Rules (Install First)",
+      "description": "Standing AI Project Charter installed first inside every dedicated AI project workspace to enforce mission, out-of-scope fences, Options-First choice replies, and strict zero-fabrication rules.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/project-charter",
+      "category": "setup",
+      "headache": "Before You Start",
+      "lifecycle": "initiate",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master",
+        "pmo-director"
+      ],
+      "safety_tier": "public-safe",
+      "safety_label": "Safe on Personal AI",
+      "packs": [
+        "solo-pm",
+        "agile-scrum",
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-project-charter",
+      "skill_path": "skills/project-charter/SKILL.md",
+      "download_zip": "/downloads/skills/project-charter.zip",
+      "lines": 55
+    },
+    {
+      "slug": "raci-auditor",
+      "name": "raci-auditor",
+      "title": "RACI Accountability Auditor",
+      "description": "Audits project RACI matrices to guarantee exactly one Accountable (A) single human per row, at least one Responsible (R) doer, and lean Consulted lists.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/audit-raci",
+      "category": "scope",
+      "headache": "Scope & Risk Surprises",
+      "lifecycle": "plan",
+      "roles": [
+        "coordinator",
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-raci-auditor",
+      "skill_path": "skills/raci-auditor/SKILL.md",
+      "download_zip": "/downloads/skills/raci-auditor.zip",
+      "lines": 47
+    },
+    {
+      "slug": "requirements-hunter",
+      "name": "requirements-hunter",
+      "title": "Requirements & Ambiguity Hunter",
+      "description": "Audits product briefs, RFPs, and PRDs for vague adjectives, silent edge cases, integration omissions, and contradictory clauses, generating sharp closed clarifying questions.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/hunt-ambiguity",
+      "category": "agile",
+      "headache": "Agile & Launches",
+      "lifecycle": "plan",
+      "roles": [
+        "scrum-master",
+        "pm"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "agile-scrum"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-requirements-hunter",
+      "skill_path": "skills/requirements-hunter/SKILL.md",
+      "download_zip": "/downloads/skills/requirements-hunter.zip",
+      "lines": 47
+    },
+    {
+      "slug": "scope-creep-tradeoff",
+      "name": "scope-creep-tradeoff",
+      "title": "Change Request & Scope Trade-Off",
+      "description": "Calculates conservative 90% PERT schedule and cost impact for mid-project requests and generates a calm, commercial 3-option Sponsor Decision Card (Add and Extend, Zero-Slip Swap, or Phase 2).",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/scope-tradeoff",
+      "category": "scope",
+      "headache": "Scope & Risk Surprises",
+      "lifecycle": "execute",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-scope-creep-tradeoff",
+      "skill_path": "skills/scope-creep-tradeoff/SKILL.md",
+      "download_zip": "/downloads/skills/scope-creep-tradeoff.zip",
+      "lines": 69
+    },
+    {
+      "slug": "sme-validation-pack",
+      "name": "sme-validation-pack",
+      "title": "SME Validation Pack Generator",
+      "description": "Generates role-specific 15-minute SME validation worksheets for Draft Baseline v0.9 assumptions, then reconciles SME 3-point PERT feedback to detect launch date collisions before locking Baseline v1.0.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/sme-review",
+      "category": "meetings",
+      "headache": "After a Messy Meeting",
+      "lifecycle": "plan",
+      "roles": [
+        "pm",
+        "scrum-master"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-sme-validation-pack",
+      "skill_path": "skills/sme-validation-pack/SKILL.md",
+      "download_zip": "/downloads/skills/sme-validation-pack.zip",
+      "lines": 48
+    },
+    {
+      "slug": "sow-contract-triage",
+      "name": "sow-contract-triage",
+      "title": "SOW & Vendor Contract Triage",
+      "description": "Audits draft Statements of Work (SOWs) and vendor proposals for vague deliverables, hidden expense traps, missing acceptance rules, and one-sided SLAs ahead of formal Legal review.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/sow-triage",
+      "category": "research",
+      "headache": "Vendors & Exports",
+      "lifecycle": "initiate",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [
+        "pmo-director"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-sow-contract-triage",
+      "skill_path": "skills/sow-contract-triage/SKILL.md",
+      "download_zip": "/downloads/skills/sow-contract-triage.zip",
+      "lines": 48
+    },
+    {
+      "slug": "sprint-retro-pack",
+      "name": "sprint-retro-pack",
+      "title": "Sprint Review & Retrospective Pack",
+      "description": "Builds outcome-focused Sprint Review scripts for stakeholders and turns messy Sprint Retrospective notes into at most 2 testable process experiments for the next Sprint.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/sprint-pack",
+      "category": "agile",
+      "headache": "Agile & Launches",
+      "lifecycle": "execute",
+      "roles": [
+        "scrum-master"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [
+        "agile-scrum"
+      ],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-sprint-retro-pack",
+      "skill_path": "skills/sprint-retro-pack/SKILL.md",
+      "download_zip": "/downloads/skills/sprint-retro-pack.zip",
+      "lines": 51
+    },
+    {
+      "slug": "tool-bridge-export",
+      "name": "tool-bridge-export",
+      "title": "Tool Bridge Exporter: Jira, Excel, Planner, Asana",
+      "description": "Exports verified project tasks and WBS baselines into strict import-ready CSV or tab-separated tables for Jira, Excel, Smartsheet, Microsoft Planner, Asana, monday.com, ServiceNow, or Confluence.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/export-tasks",
+      "category": "research",
+      "headache": "Vendors & Exports",
+      "lifecycle": "execute",
+      "roles": [
+        "coordinator",
+        "pm",
+        "scrum-master"
+      ],
+      "safety_tier": "work-tool-only",
+      "safety_label": "Work AI Only",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-tool-bridge-export",
+      "skill_path": "skills/tool-bridge-export/SKILL.md",
+      "download_zip": "/downloads/skills/tool-bridge-export.zip",
+      "lines": 48
+    },
+    {
+      "slug": "weekly-delivery-control",
+      "name": "weekly-delivery-control",
+      "title": "Weekly Delivery Control & RAID Sync",
+      "description": "Weekly PMO execution skill combining transcript triage, formula-safe 2-block Excel RAID Log synchronisation, honest Delivery Status updates, and PERT scope trade-offs.",
+      "license": "MIT",
+      "author": "pmohacks",
+      "version": "1.0.0",
+      "trigger_command": "/weekly-sync",
+      "category": "meetings",
+      "headache": "After a Messy Meeting",
+      "lifecycle": "execute",
+      "roles": [
+        "pm",
+        "pmo-director"
+      ],
+      "safety_tier": "scrub-first",
+      "safety_label": "Scrub Client Names First",
+      "packs": [],
+      "vetting": "pmo-hacks-5-gate",
+      "works_with": [
+        "chatgpt",
+        "claude",
+        "gemini",
+        "copilot",
+        "cli-agents"
+      ],
+      "source": "core",
+      "web_url": "https://pmohacks.com/skills/#skill-weekly-delivery-control",
+      "skill_path": "skills/weekly-delivery-control/SKILL.md",
+      "download_zip": "/downloads/skills/weekly-delivery-control.zip",
+      "lines": 51
+    }
+  ]
+}

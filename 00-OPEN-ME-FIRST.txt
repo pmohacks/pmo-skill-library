@@ -1,0 +1,39 @@
+PMO SKILL LIBRARY - OPEN ME FIRST (Plain-English Guide)
+=======================================================
+Friendly web guide and 65-second video: https://pmohacks.com/skills/
+Cost: $0 free forever (MIT open licence)
+
+WHAT IS AN AI "SKILL"?
+----------------------
+A skill is just a plain-English checklist saved inside a text file (.md).
+- Zero software installs on your computer.
+- Zero code runs behind your back.
+- Nothing sends emails, edits trackers, or leaves your AI chat without your approval.
+
+Keeping manual approval turned on and reading before clicking OK is good project management.
+
+HOW TO START SAFELY IN 3 CALM STEPS
+-----------------------------------
+Step 1: Inspect any file in a free personal AI first (optional, 60 seconds)
+  Open 00-AUDIT-THIS-FIRST.txt, upload any skill file into a free personal AI chat
+  (with ZERO real company or client data), and paste the short audit prompt.
+  Your own AI will read every line and explain in plain English what the file does
+  and what it never touches.
+
+Step 2: Choose how you want to use it in your company-approved AI tool
+  - Guided mode (easiest): Attach 00-SKILL-FINDER.md plus the skill files you want
+    inside a dedicated AI Project or folder, then type what is on your desk today
+    (for example: "I have messy meeting notes" or "A client asked for extra scope").
+    Your AI will suggest one matching skill, explain what it will produce, and wait
+    for your explicit OK before starting.
+  - One-at-a-time mode: Open any single folder inside skills/ and copy or attach
+    just that one SKILL.md file for today's task.
+
+Step 3: Protect client and company privacy
+  - Never paste real company or client data into a personal AI account.
+  - On your employer-approved work AI, follow your company's AI policy first.
+  - For skills marked "Scrub Client Names First", run skills/privacy-scrubber/SKILL.md
+    first so real client names, emails, and vendor rates stay masked.
+
+NEED HELP OR WANT TO BROWSE VISUALLY?
+Visit https://pmohacks.com/skills/ (zero login required).

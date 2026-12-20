@@ -1,0 +1,65 @@
+name: Submit a PM Skill
+description: Share a plain-English project management AI skill for the PMO Skill Library (no Git experience needed).
+title: "[Skill]: "
+labels: ["skill-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share a practical, plain-English checklist that helps project managers work safely with AI. Every submission goes through our 5-Gate IT safety check before appearing on [pmohacks.com/skills/](https://pmohacks.com/skills/).
+  - type: input
+    id: skill_title
+    attributes:
+      label: Skill name
+      placeholder: "Example: Vendor Demo Scorecard Builder"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What everyday PM job does it solve? (1 to 2 plain sentences)
+      placeholder: "Turns messy vendor demo notes into a side-by-side comparison table with missing-answer flags."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Workday category
+      options:
+        - Before You Start
+        - Scope & Risk Surprises
+        - After a Messy Meeting
+        - Agile & Launches
+        - Boss Updates & Career
+        - Vendors & Exports
+    validations:
+      required: true
+  - type: dropdown
+    id: safety_tier
+    attributes:
+      label: IT data-safety tier
+      options:
+        - Safe on Personal AI (no company or client data needed)
+        - Work AI Only (uses internal schedules or backlogs)
+        - Scrub Client Names First (uses transcripts, contracts, or client notes)
+    validations:
+      required: true
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Full plain-English skill instructions
+      description: Paste your checklist steps and guardrails here. Keep zero client names or confidential company details.
+      placeholder: "Step 1...\nStep 2...\nGuardrails..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety_confirm
+    attributes:
+      label: 5-Gate safety confirmation
+      options:
+        - label: This skill contains zero real client names, company secrets, or confidential data.
+          required: true
+        - label: This skill never instructs the AI to send emails/messages automatically or fetch external URLs with private data.
+          required: true
+        - label: I agree to share this skill publicly under the open MIT licence.
+          required: true
