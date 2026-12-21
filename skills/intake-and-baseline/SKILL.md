@@ -21,7 +21,7 @@ metadata:
   web_url: https://pmohacks.com/skills/#skill-intake-and-baseline
 ---
 
-# Intake & Project Baseline Builder (Skill 01)
+# Intake & Project Baseline Builder (Skill 1)
 
 ## Step 1. Scan Inputs & Print Privacy Notice First
 

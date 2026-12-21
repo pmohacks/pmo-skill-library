@@ -21,7 +21,7 @@ metadata:
   web_url: https://pmohacks.com/skills/#skill-tool-bridge-export
 ---
 
-# Tool Bridge Exporter (Skill 04)
+# Tool Bridge Exporter (Skill 4)
 
 ## Step 0. Mandatory Pre-Export Safety & Hygiene Gate
 

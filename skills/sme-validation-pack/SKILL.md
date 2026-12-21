@@ -21,7 +21,7 @@ metadata:
   web_url: https://pmohacks.com/skills/#skill-sme-validation-pack
 ---
 
-# SME Validation Pack & Collision Detector (Skill 02)
+# SME Validation Pack & Collision Detector (Skill 2)
 
 ## Mode A: Build 15-Minute Role-Specific SME Sheets (`Build SME Pack`)
 

@@ -21,7 +21,7 @@ metadata:
   web_url: https://pmohacks.com/skills/#skill-weekly-delivery-control
 ---
 
-# Weekly Delivery Control & RAID Sync (Skill 03)
+# Weekly Delivery Control & RAID Sync (Skill 3)
 
 ## Capability 1: Meeting & Transcript Triage
 
